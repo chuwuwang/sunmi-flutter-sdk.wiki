@@ -1,4 +1,4 @@
-## Scanner API Module
+🌱 🌱 🌱 **2024.05.22 update**
 
 Use the device's rear camera to scan and decode.
 
