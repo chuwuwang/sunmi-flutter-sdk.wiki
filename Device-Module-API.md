@@ -1,3 +1,5 @@
+🚀 🚀 🚀  **2024.06.07 update**
+
 Operate basic functions of the device, such as obtaining SN, version, buzzer, LED, power, etc.
 
 ### 1. getSystemParameters()
