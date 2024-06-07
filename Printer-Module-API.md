@@ -1,4 +1,4 @@
-🎉🎉🎉 **2024.05.20 update**
+🎉 🎉 🎉 **2024.05.20 update**
 
 SUNMI printing SDK basically is applicable to all SUNMI devices. For some models, the APIs may not be supported since the system version is too old. In this case, please contact SUNMI technical support to upgrade the device to the latest version.
 
